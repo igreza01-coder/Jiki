@@ -1,0 +1,14 @@
+// Roll the dice
+let attack = roll(20)
+announce(attack)
+
+let demage = roll(12)
+announce(demage)
+
+let bonus = roll(10)
+announce(bonus)
+
+let totalDemage = demage + bonus 
+
+
+strike(attack, totalDemage) 
