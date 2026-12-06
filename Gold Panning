@@ -1,0 +1,8 @@
+// Pan for gold
+
+let numberOfNuggets = 0
+repeat (5) {
+  let found = pan()
+  numberOfNuggets = numberOfNuggets + found
+}
+sell(numberOfNuggets)
