@@ -1,0 +1,30 @@
+let skyColor = hsl(210, 70, 60)
+let sunColor = rgb(255, 237, 0)
+let sunCenterY = 10
+let sunRadius = 5
+let Growth = 0.2 
+
+// Draw a slightly different version of the scene below
+// 100 times - flipbook style!
+repeat (100) {
+  sunRadius = sunRadius + 0.2
+  sunCenterY = sunCenterY + 1
+  sunColor = rgb(255, 237 - sunRadius * 2, 0)
+  skyColor = hsl(210 + sunCenterY, 70, 60)
+
+  rectangle(0, 0, 100, 100, skyColor)
+  circle(50, sunCenterY, sunRadius, sunColor)
+  rectangle(0, 85, 100, 5, "#0308ce")
+  rectangle(0, 90, 100, 10, "#C2B280")
+}
+// The sky
+rectangle(0, 0, 100, 100, skyColor)
+
+// The Sun
+circle(50, 10, 5, sunColor)
+
+// The sea
+rectangle(0, 85, 100, 5, "#0308ce")
+
+// The sand
+rectangle(0, 90, 100, 10, "#C2B280")
