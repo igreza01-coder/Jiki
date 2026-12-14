@@ -1,0 +1,14 @@
+repeat(200) {
+  let radius = Math.randomInt(2,29)
+  let x = Math.randomInt(radius,100 - radius)
+  let y = Math.randomInt(radius,100 - radius)
+
+  let hue = Math.randomInt(0,360)
+  let saturation = Math.randomInt(20,80)
+  let lightness = Math.randomInt(20,80)
+  let color = hsl(hue, saturation, lightness)
+  
+  
+  
+  circle(x, y, radius, color)
+}
