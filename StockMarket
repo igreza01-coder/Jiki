@@ -1,0 +1,12 @@
+
+let money = 10
+let year = 2026
+repeat (20) {
+  let growth = marketGrowth(year)
+  money = money * (1 + growth / 100)
+  reportTax(year, money)
+  year = year + 1
+  
+  
+}
+announceToFamily(money)
