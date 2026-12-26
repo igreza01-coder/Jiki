@@ -1,0 +1,7 @@
+let shotLength = getShotLength();
+let position = 28;
+
+repeat(shotLength) {
+  position = position + 1;
+  moveTo(position);
+}
